@@ -1,0 +1,10 @@
+region_value1 = "us-east-1"
+region_value2 = "us-east-2"
+count_region1  = 3
+count_region2  = 2
+instance_type_example1 = "t2.micro"
+instance_type_example2 = "t2.micro"
+ami_example1 = "ami-0ecb62995f68bb549"  # Example AMI for us-east-1
+ami_example2 = "ami-0f5fcdfbd140e4ab7"
+ExampleInstance1_value = "ExampleInstance1"
+ExampleInstance2_value = "ExampleInstance2"
